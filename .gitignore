@@ -1,0 +1,79 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Flutter / Dart
+.dart_tool/
+.packages
+.flutter-plugins
+.flutter-plugins-dependencies
+build/
+/.flutter-plugins
+/.flutter-plugins-dependencies
+
+# Android / Gradle
+.gradle/
+android/gradle/
+android/.gradle/
+local.properties
+gradle/
+/captures/
+/outputs/
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# VS Code
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+env/
+venv/
+.venv/
+__pypackages__/
+*.egg-info/
+dist/
+build_py_cache/
+pip-log.txt
+pip-delete-this-directory.txt
+.pytest_cache/
+.mypy_cache/
+
+# Backend-specific generated or upload folders
+Backend/reports/
+Backend/uploads/
+Backend/uploaded_apks/
+
+# Logs, databases, and temporary files
+*.log
+*.sql
+*.sqlite
+*.db
+*.pid
+
+# Secrets, keys and service files
+*.jks
+*.keystore
+key.properties
+google-services.json
+google-services.plist
+.env
+.env.*
+
+# Misc
+*.class
+*.jar
+node_modules/
+coverage/
+.coverage
+
+# JetBrains patch & workspace
+workspace.xml
+tasks.xml
+usage.statistics.xml
